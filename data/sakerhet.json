@@ -62,7 +62,7 @@
     ],
     "feedback": [
      "atgard",
-     "4 öppna feedbackpunkter, 2 rättade i PR som väntar på godkännande."
+     "5 öppna feedbackpunkter, 3 rättade i PR som väntar på godkännande."
     ]
    },
    "granskning": [
@@ -213,8 +213,8 @@
      "Ej kontrollerat. Vi har inte verifierat hur ofta databasen säkerhetskopieras eller provat en återläsning."
     ],
     "feedback": [
-     "ok",
-     "0 öppna feedbackpunkter, 0 rättade i PR som väntar på godkännande."
+     "atgard",
+     "1 öppna feedbackpunkter, 0 rättade i PR som väntar på godkännande."
     ]
    },
    "granskning": [
@@ -362,7 +362,7 @@
     ],
     "feedback": [
      "atgard",
-     "2 öppna feedbackpunkter, 0 rättade i PR som väntar på godkännande."
+     "4 öppna feedbackpunkter, 0 rättade i PR som väntar på godkännande."
     ]
    },
    "granskning": [
