@@ -35,6 +35,8 @@ När ett beslut behövs som bara Daniel kan fatta, skriv tydligt:
 
 Fortsätt sedan med annat arbete som inte beror på beslutet. Vänta inte och gissa inte.
 
+**Inga dubbla frågor eller mejl (Daniel 2026-12-04).** Innan ett mejl, en beslutsfråga eller ett meddelande går till Christian, Daniel eller någon annan: sök först i Gmail (både skickat och inkorg, minst 30 dagar bakåt) och i Agent Core efter samma ämne, samma feedback-id och samma fråga. Har mottagaren redan svarat, beslutat eller gjort något i saken: skicka inget nytt, använd det beslutet och fortsätt. En följdfråga i samma sak går i samma tråd och säger vad som redan är beslutat. Bara ett verkligt nytt beslut får skickas. Why: Christian fick samma beslutsfråga flera gånger.
+
 ## CRM-nattmotorn är FRUSEN
 
 Rör inte dessa delar (i Kunduppföljning/CRM). Ändra inte, flytta inte, döp inte om, kör inte om:
