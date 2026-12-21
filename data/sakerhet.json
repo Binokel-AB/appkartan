@@ -54,7 +54,7 @@
     ],
     "serverfunktioner": [
      "atgard",
-     "Veckogranskningen 2026-12-14 hittade brister i behörighetskontrollen på två serverfunktioner. Rättas i PR."
+     "Veckogranskningen 2026-12-21 hittade brister i behörighetskontrollen på flera serverfunktioner. Rättas i PR."
     ],
     "backup": [
      "ej",
@@ -66,8 +66,8 @@
     ]
    },
    "granskning": [
-    "2026-12-14",
-    "Veckogranskning av koden: 5 fynd (0 hög), rättas i PR."
+    "2026-12-21",
+    "Veckogranskning av koden: 8 fynd (2 hög), rättas i PR."
    ],
    "kod": "150 databasändringar (migrationer) i repot",
    "version": "2026-11-10"
