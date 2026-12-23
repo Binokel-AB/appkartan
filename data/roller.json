@@ -58,8 +58,7 @@
    "person": "Claude, ledda av Grok",
    "kort": "Hittar fel, rättar och föreslår. Godkänner aldrig sitt eget arbete.",
    "godkanner": [
-    "Ingenting. Varje ändring är ett förslag (en PR) som en människa godkänner",
-    "Undantag: sidan Byggd och skyddad uppdateras av sig själv när kontrollen är grön"
+    "Ingenting. Varje ändring är ett förslag (en PR) som en människa godkänner"
    ]
   }
  ],

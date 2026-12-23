@@ -110,7 +110,6 @@ I `.claude/agents/` i alla repon (från `appkartan`, sprids av Actionen Sprid re
 |---|---|---|
 | Publicera appkartan | Kontrollerar och publicerar den här sidan | `.github/workflows/pages.yml` i `appkartan` |
 | Sprid regler | Öppnar PR:er i alla repon när reglerna eller agenterna ändras (mergar aldrig) | `.github/workflows/sprid-regler.yml`. Kräver hemligheten `SPRID_TOKEN` |
-| Automerge av säkerhetsdata | Mergar PR:er som bara ändrar `data/sakerhet.json` när kontrollen är grön | `.github/workflows/automerge-sakerhet.yml` |
 | Rutiner (routines) | Morgonrapport varje vardag, veckogranskning av säkerhet per app, idé- och SEO-genomgång av hemsidan | claude.ai/code/routines |
 
 ## Kopplingar (MCP)
