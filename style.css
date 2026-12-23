@@ -130,7 +130,7 @@ ul.plain{margin:0;padding-left:1.1em;display:grid;gap:3px}
 .plan{display:grid;gap:2px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:10px 12px}
 .plan span{color:var(--muted);font-size:.9rem}
 
-/* Byggd och skyddad (sakerhet.html) */
+/* Tidigare översiktssida */
 :root{--ej:#7A8399}
 .tally{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .tal{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:2px;border-top:5px solid var(--c)}
